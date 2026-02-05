@@ -15,6 +15,7 @@
     <script src="https://cdn.jsdelivr.net/gh/alpine-collective/alpine-magic-helpers@0.5.x/dist/component.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.7.3/dist/alpine.min.js" defer></script>
   </head>
+
   <body>
     <div x-data="setup()" x-init="$refs.loading.classList.add('hidden'); setColors(color);" :class="{ 'dark': isDark}">
       <div class="flex h-screen antialiased text-gray-900 bg-gray-100 dark:bg-dark dark:text-light">
@@ -78,25 +79,25 @@
                   <!-- active & hover classes 'text-gray-700 dark:text-light' -->
                   <!-- inActive classes 'text-gray-400 dark:text-gray-400' -->
                   <a
-                    href="index.html"
+                    href="#"
                     role="menuitem"
                     class="block p-2 text-sm text-gray-700 transition-colors duration-200 rounded-md dark:text-light dark:hover:text-light hover:text-gray-700"
                   >
-                    Default
+                    Préenregistrement
                   </a>
                   <a
                     href="#"
                     role="menuitem"
                     class="block p-2 text-sm text-gray-400 transition-colors duration-200 rounded-md dark:hover:text-light hover:text-gray-700"
                   >
-                    Project Mangement (soon)
+                    Postenregistrement
                   </a>
                   <a
                     href="#"
                     role="menuitem"
                     class="block p-2 text-sm text-gray-400 transition-colors duration-200 rounded-md dark:hover:text-light hover:text-gray-700"
                   >
-                    E-Commerce (soon)
+                    Rapports
                   </a>
                 </div>
               </div>
@@ -476,7 +477,7 @@
 
         <div class="flex-1 h-full overflow-x-hidden overflow-y-auto">
           <!-- Navbar -->
-          <header class="relative bg-white dark:bg-darker">
+         <header class="relative bg-white dark:bg-darker">
             <div class="flex items-center justify-between p-2 border-b dark:border-primary-darker">
               <!-- Mobile menu button -->
               <button
@@ -1311,8 +1312,10 @@
             </div>
           </header>
 
+
           <!-- Main content -->
-          <main>
+         <main class="content">
+            
             <!-- Content header -->
             <div class="flex items-center justify-between px-4 py-4 border-b lg:py-6 dark:border-primary-darker">
               <h1 class="text-2xl font-semibold">Dashboard</h1>
@@ -1566,12 +1569,11 @@
                 </div>
               </div>
             </div>
-          </main>
+          
+         </main>
 
           <!-- Main footer -->
-          <footer
-            class="flex items-center justify-between p-4 bg-white border-t dark:bg-darker dark:border-primary-darker"
-          >
+          <footer class="flex items-center justify-between p-4 bg-white border-t dark:bg-darker dark:border-primary-darker">
             <div>K-WD &copy; 2021</div>
             <div>
               Made by
@@ -2300,4 +2302,5 @@
       }
     </script>
   </body>
+
 </html>
